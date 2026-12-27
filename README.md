@@ -10,12 +10,12 @@ Aperçu :
 ## Lancer
  
 ```
-python coeur_ASCI.py
+python coeur.py
 ```
  
 Python 3 suffit, rien à installer.
  
 ## Fichier
  
-- `coeur_ASCI.py` : tout le code
+- `coeur.py` : tout le code
  
